@@ -2,7 +2,7 @@
   "repository": "Hongyang-Du/PaperLeet",
   "metric": "current_stargazers",
   "label": "GitHub stars",
-  "updated_at": "2026-12-27T21:28:24Z",
+  "updated_at": "2026-12-29T01:07:51Z",
   "stale": false,
   "points": [
     {
@@ -107,59 +107,59 @@
     },
     {
       "date": "2026-11-09",
-      "value": 241
+      "value": 240
     },
     {
       "date": "2026-11-10",
-      "value": 243
+      "value": 242
     },
     {
       "date": "2026-11-11",
-      "value": 244
+      "value": 243
     },
     {
       "date": "2026-11-13",
-      "value": 245
+      "value": 244
     },
     {
       "date": "2026-11-14",
-      "value": 246
+      "value": 245
     },
     {
       "date": "2026-11-19",
-      "value": 247
+      "value": 246
     },
     {
       "date": "2026-11-20",
-      "value": 248
+      "value": 247
     },
     {
       "date": "2026-11-28",
-      "value": 249
+      "value": 248
     },
     {
       "date": "2026-12-06",
-      "value": 250
+      "value": 249
     },
     {
       "date": "2026-12-10",
-      "value": 251
+      "value": 250
     },
     {
       "date": "2026-12-12",
-      "value": 252
+      "value": 251
     },
     {
       "date": "2026-12-18",
-      "value": 253
+      "value": 252
     },
     {
       "date": "2026-12-25",
-      "value": 254
+      "value": 253
     },
     {
-      "date": "2026-12-27",
-      "value": 254
+      "date": "2026-12-29",
+      "value": 253
     }
   ]
 }
