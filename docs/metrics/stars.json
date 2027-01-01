@@ -2,7 +2,7 @@
   "repository": "Hongyang-Du/PaperLeet",
   "metric": "current_stargazers",
   "label": "GitHub stars",
-  "updated_at": "2026-12-31T22:41:33Z",
+  "updated_at": "2027-01-01T22:47:05Z",
   "stale": false,
   "points": [
     {
@@ -159,6 +159,10 @@
     },
     {
       "date": "2026-12-31",
+      "value": 254
+    },
+    {
+      "date": "2027-01-01",
       "value": 254
     }
   ]
